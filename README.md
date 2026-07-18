@@ -28,6 +28,11 @@ A full-stack e-commerce web app inspired by Myntra, built with **React + Redux T
 ![Loading Screen](https://github.com/user-attachments/assets/715c1765-415e-4056-97d9-844c9a91735f)
 
 </details>
+## 💻 Code Preview
+
+A glimpse of the `Bagsummary.jsx` component — calculates cart totals (MRP, discount, convenience fee) from Redux state.
+
+![Code Preview](https://github.com/user-attachments/assets/4e5d925b-67a3-4f25-84dd-55bc3cd2ba9d)
 
 ## ✨ Features
 
